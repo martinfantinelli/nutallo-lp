@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+*.local
+index.html.bak
+.claude/
+.vscode/
