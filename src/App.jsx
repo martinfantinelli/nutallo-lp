@@ -1,3 +1,4 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Navbar        from './components/Navbar'
 import Hero          from './components/Hero'
 import Ticker        from './components/Ticker'
@@ -8,8 +9,9 @@ import CTA           from './components/CTA'
 import Contact       from './components/Contact'
 import Footer        from './components/Footer'
 import WhatsAppFloat from './components/WhatsAppFloat'
+import ServicePage   from './pages/ServicePage'
 
-export default function App() {
+function Home() {
   return (
     <>
       <Navbar />
@@ -23,5 +25,16 @@ export default function App() {
       <Footer />
       <WhatsAppFloat />
     </>
+  )
+}
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/servicos/:slug" element={<ServicePage />} />
+      </Routes>
+    </BrowserRouter>
   )
 }

@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link, useLocation } from 'react-router-dom'
 import useNavStuck from '../hooks/useNavStuck'
 import WppIcon from './WppIcon'
 
@@ -8,19 +9,22 @@ export default function Navbar() {
   const stuck = useNavStuck()
   const [open, setOpen] = useState(false)
   const close = () => setOpen(false)
+  const { pathname } = useLocation()
+  const isHome = pathname === '/'
+  const s = (id) => isHome ? `#${id}` : `/#${id}`
 
   return (
     <>
       <nav id="nav" className={stuck ? 'stuck' : ''}>
-        <a href="#" className="nav-logo">
+        <Link to="/" className="nav-logo">
           <img src="/nutallopf.jpg" alt="Nutallo" className="nav-logo-img" />
           <span className="nav-logo-text">NUTALLO <em>MOTORSPORT</em></span>
-        </a>
+        </Link>
 
         <ul className="nav-links">
-          <li><a href="#services">Serviços</a></li>
-          <li><a href="#about">Sobre</a></li>
-          <li><a href="#contact">Contato</a></li>
+          <li><a href={s('services')}>Serviços</a></li>
+          <li><a href={s('about')}>Sobre</a></li>
+          <li><a href={s('contact')}>Contato</a></li>
         </ul>
 
         <a href={WPP} target="_blank" rel="noreferrer" className="nav-wpp">
@@ -34,9 +38,9 @@ export default function Navbar() {
       </nav>
 
       <div className={`nav-drawer ${open ? 'open' : ''}`}>
-        <a href="#services" onClick={close}>Serviços</a>
-        <a href="#about"    onClick={close}>Sobre</a>
-        <a href="#contact"  onClick={close}>Contato</a>
+        <a href={s('services')} onClick={close}>Serviços</a>
+        <a href={s('about')}    onClick={close}>Sobre</a>
+        <a href={s('contact')}  onClick={close}>Contato</a>
         <a href={WPP} target="_blank" rel="noreferrer" style={{ color: 'var(--wpp)' }} onClick={close}>
           WhatsApp: (51) 98524-4020
         </a>

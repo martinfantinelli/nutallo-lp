@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import useScrollReveal from '../hooks/useScrollReveal'
 import { services } from '../data/services'
 
@@ -9,15 +10,15 @@ function ArrowIcon() {
   )
 }
 
-function ServiceRow({ id, name, desc, delay }) {
+function ServiceRow({ id, name, desc, slug, delay }) {
   const ref = useScrollReveal(delay)
   return (
-    <div ref={ref} className="svc-row fade">
+    <Link ref={ref} to={`/servicos/${slug}`} className="svc-row fade">
       <span className="svc-num">{id}</span>
       <span className="svc-name">{name}</span>
       <span className="svc-desc">{desc}</span>
       <span className="svc-arrow"><ArrowIcon /></span>
-    </div>
+    </Link>
   )
 }
 
@@ -39,7 +40,10 @@ export default function Services() {
         {services.map((svc, i) => (
           <ServiceRow
             key={svc.id}
-            {...svc}
+            id={svc.id}
+            name={svc.name}
+            desc={svc.desc}
+            slug={svc.slug}
             delay={(i % 3) * 0.1}
           />
         ))}
