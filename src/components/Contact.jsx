@@ -1,6 +1,6 @@
-import useScrollReveal from '../hooks/useScrollReveal'
+import Reveal from './Reveal'
 
-const WPP = 'https://wa.me/5551985244020'
+const WPP = 'https://wa.me/5551985244020?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento.'
 
 function IgIcon() {
   return (
@@ -21,31 +21,29 @@ function FbIcon() {
 }
 
 export default function Contact() {
-  const ref = useScrollReveal()
-
   return (
     <section id="contact">
-      <div ref={ref} className="contact-info fade">
-        <h2 className="contact-heading">ONDE<br /><span>ESTAMOS</span></h2>
+      <Reveal className="contact-info">
+        <h2 className="display">Onde<br /><span className="red">estamos</span></h2>
 
         <div className="contact-items">
           <div>
-            <p className="c-item-label">Endereço</p>
-            <p className="c-item-val">
+            <p className="c-label">Endereço</p>
+            <p className="c-val">
               Av. Nonoai, 1212 — Loja 02<br />
               Nonoai · Porto Alegre · RS<br />
               CEP 91.720-000
             </p>
           </div>
           <div>
-            <p className="c-item-label">Telefone / WhatsApp</p>
-            <p className="c-item-val">
+            <p className="c-label">Telefone / WhatsApp</p>
+            <p className="c-val mono">
               <a href={WPP} target="_blank" rel="noreferrer">(51) 98524-4020</a>
             </p>
           </div>
           <div>
-            <p className="c-item-label">Horário</p>
-            <p className="c-item-val">Segunda a Sexta<br />08:00 às 18:00</p>
+            <p className="c-label">Horário</p>
+            <p className="c-val">Segunda a Sexta · 08h às 18h</p>
           </div>
         </div>
 
@@ -57,7 +55,7 @@ export default function Contact() {
             <FbIcon /> Facebook
           </a>
         </div>
-      </div>
+      </Reveal>
 
       <div className="contact-map">
         <iframe

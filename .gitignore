@@ -5,3 +5,8 @@ dist
 index.html.bak
 .claude/
 .vscode/
+.vercel
+
+# old design exploration (heavy png/screenshots)
+design-demos
+/nutallopf.jpg

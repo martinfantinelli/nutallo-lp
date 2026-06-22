@@ -59,7 +59,7 @@ export const services = [
       { title: 'CALIBRAÇÃO', desc: 'Remapeamento específico para o sistema instalado com validação no dinamômetro.' },
     ],
     stat: { num: '2X', unit: '', label: 'Potência possível com turbo' },
-    image: 'https://images.unsplash.com/photo-1619767886558-efdc259cde1a?w=1400&q=80&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1591879742348-13012c2963bf?w=1400&q=80&auto=format&fit=crop',
   },
   {
     id: '03',
@@ -90,7 +90,7 @@ export const services = [
       { title: 'MONTAGEM', desc: 'Montagem com torques de especificação e vedação de acordo com a aplicação.' },
     ],
     stat: { num: '4X', unit: '', label: 'Resistência vs. componentes originais' },
-    image: 'https://images.unsplash.com/photo-1551836022-deb4988cc6c0?w=1400&q=80&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1720244253125-f39d7aeccccf?w=1400&q=80&auto=format&fit=crop',
   },
   {
     id: '04',
@@ -121,7 +121,7 @@ export const services = [
       { title: 'INSTALAÇÃO', desc: 'Montagem e alinhamento final com teste de estanqueidade e funcionamento.' },
     ],
     stat: { num: '304', unit: '', label: 'Aço inox AISI em todos os sistemas' },
-    image: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1400&q=80&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1692309175422-b9d614f4764e?w=1400&q=80&auto=format&fit=crop',
   },
   {
     id: '05',
@@ -152,7 +152,7 @@ export const services = [
       { title: 'ALINHAMENTO', desc: 'Alinhamento 3D com parâmetros de geometria ajustados ao objetivo final.' },
     ],
     stat: { num: '3D', unit: '', label: 'Alinhamento computadorizado' },
-    image: 'https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1400&q=80&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1760836395865-0c20fff2aefd?w=1400&q=80&auto=format&fit=crop',
   },
   {
     id: '06',
@@ -183,6 +183,6 @@ export const services = [
       { title: 'LAUDO', desc: 'Emissão de laudo técnico completo com curvas, dados e comparativo.' },
     ],
     stat: { num: '100', unit: '%', label: 'Resultados com laudo técnico' },
-    image: 'https://images.unsplash.com/photo-1597007043490-29f49f4d67c1?w=1400&q=80&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=1400&q=80&auto=format&fit=crop',
   },
 ]
